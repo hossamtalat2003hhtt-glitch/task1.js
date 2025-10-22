@@ -1,0 +1,140 @@
+body {
+  font-family: "Cairo", sans-serif;
+background-color: #c5dddd;
+  text-align: center;
+  color: #000000;
+  min-height: 100vh;
+}
+
+.title {
+  margin: 30px 0;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+  
+}
+
+.product {
+  background: #fff9f9;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid transparent;
+  width: 230px;
+  height: 230px;
+  overflow: hidden;
+}
+
+/* لما تمر الماوس */
+.product:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(156, 194, 219, 0.3);
+}
+
+/* لما تضغط عليه */
+.product:active {
+  border-color: #00bcd4;
+  background: #262626;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+  transform: scale(0.98);
+}
+
+.product img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product h3 {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #000000;
+}
+
+/* شكل الزر */
+#showPricesBtn {
+  margin-top: 25px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00bcd4, #2196f3);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  display: none;
+}
+
+/* تأثير الزر عند المرور */
+#showPricesBtn:hover {
+  background: linear-gradient(90deg, #2196f3, #00bcd4);
+  transform: scale(1.05);
+}
+
+/* شكل منطقة الأسماء والسعر */
+#content {
+  margin-top: 30px;
+  font-size: 18px;
+  color: #000000;
+  background:  #86c5c5;
+  padding: 15px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.product {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 230px;
+  height: 200px;
+  opacity: 0.9; /* ✅ أولها خفيفة شوية */
+}
+
+/* لما تكون متعلمة */
+.product.selected {
+  background: linear-gradient(135deg, #cce5ff, #99ccff);
+  border: 2px solid #007bff;
+  transform: scale(1.05);
+  opacity: 1; /* ✅ تبقى أوضح */
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.4);
+}
+
+/* لما تمر الماوس */
+.product:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
